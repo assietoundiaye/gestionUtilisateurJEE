@@ -1,0 +1,14 @@
+# Eclipse
+.classpath
+.project
+.settings/
+build/
+
+# Tomcat
+target/
+
+# OS
+.DS_Store
+
+# Credentials (ne jamais committer)
+# DBConnection.java contient les credentials — à configurer localement
